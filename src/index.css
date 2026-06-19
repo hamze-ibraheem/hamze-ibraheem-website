@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-bg-main: var(--bg-main);
+  --color-bg-app: var(--bg-app);
+  --color-bg-card: var(--bg-card);
+  --color-bg-card-hover: var(--bg-card-hover);
+  --color-border-app: var(--border-app);
+  --color-border-hover: var(--border-hover);
+  --color-text-main: var(--text-main);
+  --color-text-strong: var(--text-strong);
+  --color-text-muted: var(--text-muted);
+  --color-text-secondary: var(--text-secondary);
+}
+
+:root {
+  /* Default Dark Mode */
+  --bg-main: #050505;
+  --bg-app: #0a0a0a;
+  --bg-card: #111111;
+  --bg-card-hover: #151515;
+  --border-app: rgba(255, 255, 255, 0.05);
+  --border-hover: rgba(255, 255, 255, 0.1);
+  --text-main: #f1f5f9; /* slate-100 */
+  --text-strong: #ffffff;
+  --text-muted: #94a3b8; /* slate-400 */
+  --text-secondary: #cbd5e1; /* slate-300 */
+}
+
+/* Light Mode */
+body.light-mode {
+  --bg-main: #f8fafc;
+  --bg-app: #ffffff;
+  --bg-card: #f1f5f9;
+  --bg-card-hover: #e2e8f0;
+  --border-app: rgba(0, 0, 0, 0.05);
+  --border-hover: rgba(0, 0, 0, 0.15);
+  --text-main: #1e293b; /* slate-800 */
+  --text-strong: #0f172a; /* slate-900 */
+  --text-muted: #64748b; /* slate-500 */
+  --text-secondary: #475569; /* slate-600 */
+}
+
+/* Purple Mode */
+body.purple-mode {
+  --bg-main: #0b0515;
+  --bg-app: #130a21;
+  --bg-card: #1d1033;
+  --bg-card-hover: #261645;
+  --border-app: rgba(168, 85, 247, 0.1); /* purple-500 with opacity */
+  --border-hover: rgba(168, 85, 247, 0.2);
+  --text-main: #f3e8ff; /* purple-100 */
+  --text-strong: #faf5ff; /* purple-50 */
+  --text-muted: #d8b4fe; /* purple-300 */
+  --text-secondary: #e9d5ff; /* purple-200 */
+}
