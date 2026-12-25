@@ -13,6 +13,7 @@ import { CertificationsServices } from "./components/CertificationsServices";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { ScrollToTop } from "./components/ScrollToTop";
+import { WhatsAppButton } from "./components/WhatsAppButton";
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <WhatsAppButton />
       <ScrollToTop />
     </div>
   );

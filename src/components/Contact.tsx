@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Send, MessageCircle } from "lucide-react";
 import { personalInfo } from "../data/portfolio";
 
 export function Contact() {
@@ -25,6 +25,16 @@ export function Contact() {
                 </div>
               </a>
               
+              <a href={personalInfo.whatsapp.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 p-5 rounded-xl border border-emerald-500/30 bg-bg-card hover:bg-emerald-500/10 hover:border-emerald-400/60 transition-all group">
+                <div className="w-14 h-14 bg-black border border-emerald-500/30 text-emerald-400 rounded-lg flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:text-emerald-300 group-hover:border-emerald-400 transition-all">
+                  <MessageCircle size={22} />
+                </div>
+                <div>
+                  <h4 className="text-[10px] uppercase tracking-widest font-bold text-emerald-400 mb-1">WhatsApp — One Click</h4>
+                  <p className="font-bold text-slate-200">{personalInfo.whatsapp.number}</p>
+                </div>
+              </a>
+
               <div className="flex items-center gap-5 p-5 rounded-xl border border-border-app bg-bg-card hover:bg-bg-card-hover hover:border-border-hover transition-all group">
                 <div className="w-14 h-14 bg-black border border-border-hover text-text-secondary rounded-lg flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:text-blue-400 group-hover:border-blue-500/30 transition-all">
                   <MapPin size={22} />

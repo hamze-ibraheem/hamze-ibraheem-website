@@ -3,6 +3,12 @@ export const personalInfo = {
   title: "Senior Mobile Developer & Founder",
   location: "Amman, Jordan (Open to Remote - Global)",
   email: "hamzehamooz@gmail.com",
+  whatsapp: {
+    number: "+962780691315",
+    url: `https://wa.me/962780691315?text=${encodeURIComponent(
+      "Hello Hamza, I would like to invite you to discuss a client service project or a career opportunity.\n\nمرحباً حمزة، أود دعوتك للتقديم أو مناقشة مشروع / خدمة عملاء أو فرصة وظيفية."
+    )}`
+  },
   summary: "A highly organized and hardworking mobile application specialist with 10+ years of experience building innovative, user-friendly mobile and web solutions. Passionate about cross-platform development, clean architecture, and delivering exceptional digital experiences. Founder of Task Foundation LLC, dedicated to driving innovation through cutting-edge technology.",
   highlights: {
     experience: "10+ years",
