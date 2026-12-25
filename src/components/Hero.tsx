@@ -68,14 +68,16 @@ export function Hero() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(59,130,246,0.15)] hover:shadow-[0_0_80px_rgba(59,130,246,0.25)] transition-shadow duration-700 border border-border-hover w-72 h-72 lg:w-[400px] lg:h-[400px] bg-bg-app flex items-center justify-center ring-1 ring-white/5"
+              className="relative rounded-full overflow-hidden shadow-[0_0_80px_rgba(59,130,246,0.35)] hover:shadow-[0_0_100px_rgba(6,182,212,0.45)] transition-shadow duration-700 border-2 border-blue-400/40 w-72 h-72 lg:w-[400px] lg:h-[400px] bg-gradient-to-tr from-[#06122e] via-[#0c2754] to-[#0891b2] flex items-center justify-center ring-4 ring-blue-500/20"
             >
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(56,189,248,0.35),transparent_55%),radial-gradient(circle_at_75%_80%,rgba(59,130,246,0.4),transparent_55%)] pointer-events-none z-10 mix-blend-screen"></div>
               <img 
                 src="/profile.jpg" 
                 alt="Hamza Ibrahim" 
-                className="w-full h-full object-cover object-top opacity-95"
+                className="w-full h-full object-cover object-top contrast-110 saturate-110 brightness-105 mix-blend-luminosity opacity-95"
               />
-              <div className="absolute inset-0 rounded-full shadow-[inset_0_0_40px_rgba(0,0,0,0.8)] pointer-events-none"></div>
+              <div className="absolute inset-0 rounded-full bg-gradient-to-t from-blue-950/70 via-transparent to-cyan-500/15 pointer-events-none z-10"></div>
+              <div className="absolute inset-0 rounded-full shadow-[inset_0_0_45px_rgba(6,18,46,0.85)] pointer-events-none z-10"></div>
             </motion.div>
             
             {/* Floating badge 1: Current role */}
