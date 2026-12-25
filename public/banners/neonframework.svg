@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="65%" stop-color="#060a14"/>
+      <stop offset="100%" stop-color="#03050a"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="35%" cy="38%" r="38%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMagenta" cx="70%" cy="35%" r="35%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172033" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glowCyan)"/>
+  <rect width="1280" height="720" fill="url(#glowMagenta)"/>
+
+  <!-- Circuit grid -->
+  <g stroke="#22d3ee" stroke-opacity="0.1" stroke-width="1">
+    <path d="M0 144 H1280 M0 288 H1280 M0 432 H1280 M0 576 H1280"/>
+    <path d="M160 0 V720 M320 0 V720 M480 0 V720 M640 0 V720 M800 0 V720 M960 0 V720 M1120 0 V720"/>
+  </g>
+
+  <!-- Dual-OS Phone Wireframes -->
+  <g transform="translate(260,130)">
+    <rect width="160" height="310" rx="26" fill="url(#cardGrad)" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2.5"/>
+    <rect x="52" y="16" width="56" height="8" rx="4" fill="#22d3ee" fill-opacity="0.5"/>
+    <rect x="20" y="46" width="120" height="74" rx="12" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <rect x="20" y="138" width="120" height="14" rx="7" fill="#e2e8f0" fill-opacity="0.65"/>
+    <rect x="20" y="164" width="84" height="10" rx="5" fill="#94a3b8" fill-opacity="0.4"/>
+    <rect x="20" y="196" width="120" height="44" rx="10" fill="url(#neonLine)" fill-opacity="0.35" stroke="#22d3ee" stroke-opacity="0.6"/>
+  </g>
+
+  <g transform="translate(860,130)">
+    <rect width="160" height="310" rx="26" fill="url(#cardGrad)" stroke="#d946ef" stroke-opacity="0.6" stroke-width="2.5"/>
+    <rect x="52" y="16" width="56" height="8" rx="4" fill="#d946ef" fill-opacity="0.5"/>
+    <rect x="20" y="46" width="120" height="74" rx="12" fill="#d946ef" fill-opacity="0.15" stroke="#e879f9" stroke-opacity="0.4"/>
+    <rect x="20" y="138" width="120" height="14" rx="7" fill="#e2e8f0" fill-opacity="0.65"/>
+    <rect x="20" y="164" width="90" height="10" rx="5" fill="#94a3b8" fill-opacity="0.4"/>
+    <rect x="20" y="196" width="120" height="44" rx="10" fill="#a855f7" fill-opacity="0.25" stroke="#d946ef" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- Connecting arcs -->
+  <path d="M420 260 C500 260, 500 280, 560 280" fill="none" stroke="url(#neonLine)" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M720 280 C780 280, 780 260, 860 260" fill="none" stroke="url(#neonLine)" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Center Declarative Code Card -->
+  <g transform="translate(490,170)">
+    <rect width="300" height="220" rx="20" fill="url(#cardGrad)" stroke="url(#neonLine)" stroke-width="2"/>
+    <circle cx="28" cy="26" r="5" fill="#f43f5e"/>
+    <circle cx="46" cy="26" r="5" fill="#facc15"/>
+    <circle cx="64" cy="26" r="5" fill="#10b981"/>
+    <text x="28" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#22d3ee">@state count = 0</text>
+    <text x="28" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#c084fc">view NativeApp {</text>
+    <text x="48" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#e2e8f0">Column { Text(count) }</text>
+    <text x="28" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#c084fc">}</text>
+  </g>
+
+  <!-- Title -->
+  <text x="640" y="545" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">Neon Framework</text>
+  <text x="640" y="590" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#94a3b8" letter-spacing="3">DART • NEONLANG • NATIVE ANDROID &amp; IOS</text>
+</svg>
