@@ -1,11 +1,13 @@
 import { motion } from "motion/react";
 import { projects } from "../data/portfolio";
-import { ExternalLink, ExternalLinkIcon, Filter, ArrowUpDown } from "lucide-react";
+import { ExternalLink, ExternalLinkIcon, Filter, ArrowUpDown, Images } from "lucide-react";
 import React, { useState, useMemo } from "react";
+import { ProjectGalleryModal } from "./ProjectGalleryModal";
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState("All");
   const [sortBy, setSortBy] = useState<"Default" | "Year">("Default");
+  const [selectedProject, setSelectedProject] = useState<any | null>(null);
 
   // Extract unique categories (tags)
   const categories = useMemo(() => {
@@ -110,37 +112,32 @@ export function Projects() {
               transition={{ duration: 0.5, delay: (index % 3) * 0.1 }}
               className="bg-bg-card rounded-2xl overflow-hidden border border-border-app hover:border-blue-500/30 transition-all duration-300 group flex flex-col h-full hover:shadow-2xl hover:shadow-blue-900/10"
             >
-                {project.gallery ? (
-                  <div className="relative h-56 w-full flex overflow-x-auto snap-x snap-mandatory scrollbar-hide border-b border-border-app">
-                    {project.gallery.map((img: string, i: number) => (
-                      <div key={i} className="min-w-full h-full relative snap-center shrink-0">
-                        <img 
-                          src={img} 
-                          alt={`${project.name} screenshot ${i + 1}`} 
-                          className="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-300"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#111] via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
-                      </div>
-                    ))}
-                    <div className="absolute top-4 end-4 bg-black/60 backdrop-blur-md border border-border-hover px-3 py-1.5 rounded text-[10px] uppercase font-bold tracking-widest text-text-secondary z-10 pointer-events-none">
-                      {project.duration?.split(' ')[2] || project.duration}
-                    </div>
+                <button
+                  type="button"
+                  onClick={() => project.gallery?.length && setSelectedProject(project)}
+                  disabled={!project.gallery?.length}
+                  className={`relative h-56 w-full overflow-hidden bg-black/50 border-b border-border-app text-start ${project.gallery?.length ? "cursor-pointer" : "cursor-default"}`}
+                >
+                  <img 
+                    src={project.image} 
+                    alt={project.name} 
+                    className="w-full h-full object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111] via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300"></div>
+                  
+                  {/* Year/Duration badge floating on image */}
+                  <div className="absolute top-4 end-4 bg-black/60 backdrop-blur-md border border-border-hover px-3 py-1.5 rounded text-[10px] uppercase font-bold tracking-widest text-text-secondary z-10 pointer-events-none">
+                    {project.duration?.split(' ')[2] || project.duration}
                   </div>
-                ) : (
-                  <div className="relative h-56 overflow-hidden bg-black/50 border-b border-border-app">
-                    <img 
-                      src={project.image} 
-                      alt={project.name} 
-                      className="w-full h-full object-cover opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#111] via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300"></div>
-                    
-                    {/* Year/Duration badge floating on image */}
-                    <div className="absolute top-4 end-4 bg-black/60 backdrop-blur-md border border-border-hover px-3 py-1.5 rounded text-[10px] uppercase font-bold tracking-widest text-text-secondary z-10 pointer-events-none">
-                      {project.duration?.split(' ')[2] || project.duration}
+
+                  {/* Gallery badge if project has PDF slides */}
+                  {project.gallery?.length > 0 && (
+                    <div className="absolute bottom-3 start-4 bg-blue-600/90 backdrop-blur-md border border-blue-400/40 px-3 py-1.5 rounded-full text-[10px] uppercase font-bold tracking-widest text-white flex items-center gap-1.5 z-10 shadow-lg group-hover:bg-blue-500 transition-colors">
+                      <Images size={12} />
+                      View Gallery ({project.gallery.length})
                     </div>
-                  </div>
-                )}
+                  )}
+                </button>
                 
                 <div className="p-8 flex flex-col flex-grow">
                 <div className="mb-4">
@@ -189,6 +186,7 @@ export function Projects() {
           ))}
         </div>
       </div>
+      <ProjectGalleryModal project={selectedProject} onClose={() => setSelectedProject(null)} />
     </section>
   );
 }
