@@ -71,9 +71,9 @@ export function Hero() {
               className="relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(59,130,246,0.15)] hover:shadow-[0_0_80px_rgba(59,130,246,0.25)] transition-shadow duration-700 border border-border-hover w-72 h-72 lg:w-[400px] lg:h-[400px] bg-bg-app flex items-center justify-center ring-1 ring-white/5"
             >
               <img 
-                src="https://scontent.famm10-2.fna.fbcdn.net/v/t39.30808-6/556506048_24599888859681411_229219212710602085_n.jpg?stp=dst-jpg_tt6&cstp=mx1704x1704&ctp=s1704x1704&_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=xF26O3jfM0gQ7kNvwEE9sNq&_nc_oc=AdqYvEHDYLYlIxhd-qA8GftUkJ2QWtnzUCgResZAoI8deaIB1Sh46ZoK-vKUkhHCqjQ&_nc_zt=23&_nc_ht=scontent.famm10-2.fna&_nc_gid=FvyFj48XU9pG890VAVjDsQ&_nc_ss=7b2a8&oh=00_Af8iswyEAd35at_9oPlFysDrRy1fa2GoLbWPpoTgPmCUcw&oe=6A3AEA62" 
+                src="/profile.jpg" 
                 alt="Hamza Ibrahim" 
-                className="w-full h-full object-cover object-center opacity-90"
+                className="w-full h-full object-cover object-top opacity-95"
               />
               <div className="absolute inset-0 rounded-full shadow-[inset_0_0_40px_rgba(0,0,0,0.8)] pointer-events-none"></div>
             </motion.div>

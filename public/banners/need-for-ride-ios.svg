@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="62%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#03050a"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="38%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="65%" cy="36%" r="32%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glowBlue)"/>
+  <rect width="1280" height="720" fill="url(#glowCyan)"/>
+
+  <!-- Map grid -->
+  <g stroke="#334155" stroke-opacity="0.22" stroke-width="1">
+    <path d="M0 120 H1280 M0 240 H1280 M0 360 H1280 M0 480 H1280 M0 600 H1280"/>
+    <path d="M160 0 V720 M320 0 V720 M480 0 V720 M640 0 V720 M800 0 V720 M960 0 V720 M1120 0 V720"/>
+  </g>
+
+  <!-- Stylized route path -->
+  <path d="M260 350 C410 350, 440 200, 640 240 C830 278, 860 180, 1020 210" fill="none" stroke="url(#routeGrad)" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <circle cx="260" cy="350" r="10" fill="#38bdf8"/>
+  <circle cx="1020" cy="210" r="10" fill="#60a5fa"/>
+
+  <!-- Driver Card -->
+  <g transform="translate(360,155)">
+    <rect width="235" height="260" rx="22" fill="url(#cardGrad)" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="117" cy="92" r="42" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="117" cy="92" r="14" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+    <line x1="117" y1="64" x2="117" y2="78" stroke="#e2e8f0" stroke-width="3"/>
+    <line x1="93" y1="106" x2="105" y2="99" stroke="#e2e8f0" stroke-width="3"/>
+    <line x1="141" y1="106" x2="129" y2="99" stroke="#e2e8f0" stroke-width="3"/>
+    <text x="117" y="182" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">DRIVER</text>
+    <rect x="48" y="204" width="138" height="10" rx="5" fill="#38bdf8" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Passenger Card -->
+  <g transform="translate(685,155)">
+    <rect width="235" height="260" rx="22" fill="url(#cardGrad)" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="117" cy="92" r="42" fill="#3b82f6" fill-opacity="0.18" stroke="#60a5fa" stroke-width="2.5"/>
+    <circle cx="117" cy="78" r="13" fill="#e2e8f0"/>
+    <path d="M90 116 C90 99, 144 99, 144 116" fill="none" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+    <text x="117" y="182" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">PASSENGER</text>
+    <rect x="48" y="204" width="138" height="10" rx="5" fill="#3b82f6" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Title -->
+  <text x="640" y="545" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="-1">Need for Ride iOS App</text>
+  <text x="640" y="590" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#94a3b8" letter-spacing="3">IOS • RIDE SHARING • DRIVER &amp; PASSENGER</text>
+</svg>

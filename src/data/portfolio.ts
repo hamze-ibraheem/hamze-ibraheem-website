@@ -53,6 +53,14 @@ export const skills = {
 
 export const experience = [
   {
+    role: "Full Stack Developer (Web/Mobile)",
+    company: "iDoc Health Technology",
+    duration: "Jun 2026 - Nov 2026",
+    location: "Remote / Amman, Jordan",
+    description: "Developed and maintained full-stack web and mobile healthcare solutions, aligning technical architecture with product and clinical workflows.",
+    skills: ["Full Stack", "Web Development", "Mobile Development", "Flutter", "REST APIs"]
+  },
+  {
     role: "Senior Mobile Developer",
     company: "Nextwo Co.",
     duration: "Nov 2022 - May 2026",
@@ -272,6 +280,13 @@ export const projects: any[] = [
     liveString: "View Project",
   },
   {
+    name: "Need for Ride iOS App",
+    duration: "2018 - Present",
+    description: "The iOS companion app for Need for Ride, featuring dedicated driver and passenger role selection, authentication, and cab booking flows.",
+    image: "/banners/need-for-ride-ios.svg",
+    tags: ["Mobile App", "iOS"],
+  },
+  {
     name: "AWM Store Android App",
     duration: "2018 - Present",
     description: "AWM Stores e-commerce application to buy products.",
@@ -318,6 +333,15 @@ export const projects: any[] = [
     description: "A gamification educational app based on questions randomly generated.",
     image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800",
     tags: ["Mobile App"],
+  },
+  {
+    name: "Gamification Android App",
+    duration: "2018 - Present",
+    description: "The dedicated Android mobile app for Knowledge Charger gamification—featuring quizzes, leaderboards, badges, weekly/monthly/yearly trophies, and point redemptions.",
+    image: "/banners/gamification-android-app.svg",
+    tags: ["Mobile App", "Android"],
+    links: [{ label: "View Project", url: "https://play.google.com/store/apps/details?id=com.mshatarah.knowledgecharger" }],
+    liveString: "View Project",
   },
   {
     name: "TPI Tourism App Project",
